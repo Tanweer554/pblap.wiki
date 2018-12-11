@@ -4,11 +4,11 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace Interest_calculator
+namespace interest_calculator
 {
     interface IAccount
     {
-         double CalculateInterest();
+        double CalculateInterest();
     }
     class Program
     {
@@ -19,11 +19,11 @@ namespace Interest_calculator
             switch (s)
             {
                 case 1:
-                    SBaccount sba = new SBaccount();
-                    double sd=sba.CalculateInterest();
+                    SBAccount sba = new SBAccount();
+                    double sd = sba.CalculateInterest();
                     if (sd != 0)
                     {
-                        Console.WriteLine("Interest is:{0}",d);
+                        Console.WriteLine("Interest is:{0}", sd);
                     }
                     else
                     {
@@ -33,18 +33,20 @@ namespace Interest_calculator
                     break;
                 case 2:
                     FDaccount fda = new FDaccount();
-                    double fd= fda.CalculateInterest();
+                    double fd = fda.CalculateInterest();
                     break;
                 case 3:
                     RDaccount rda = new RDaccount();
-                    rda.CalculateInterest();
+                    double rd=rda.CalculateInterest();
                     break;
                 case 4:
                     break;
             }
-          
+
             Console.ReadKey();
         }
     }
-}
+ }
+
+
 
